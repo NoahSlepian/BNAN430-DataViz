@@ -66,7 +66,7 @@ I believe data is only useful when people can act on it. I use Tableau, Excel an
 - Data Storytelling with Adobe Express, November 2, 2026
 - Product Pitch with Generative AI in Adobe Express, November 16, 2026
 
-**AI Fluency: Framework & Foundations**: certificate in the [ai folder](ai/)
+**AI Professional Skills Certification** (The Career Accelerator, August 2025, credential ID 159189635): details in the [ai folder](ai/)
 
 ---
 
