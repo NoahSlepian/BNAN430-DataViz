@@ -1,4 +1,85 @@
-# BNAN430-DataViz
+# Noah Slepian | Data Visualization & Business Analytics Portfolio
+
+## About Me
+
+**Noah Slepian** · MIS and Business Analytics student, University of Arizona · Seeking Business Analyst / Data Analyst roles
+
+I believe data is only useful when people can act on it. I use Tableau, Excel and Power BI to turn business questions into clear recommendations, from pricing and profitability to customer targeting and operations planning, designed for the decision maker who has to act on them.
+
+[Tableau Public](https://public.tableau.com/app/profile/noah.slepian) · [LinkedIn](https://www.linkedin.com/in/noahslepian/) · [GitHub](https://github.com/NoahSlepian)
+
+---
+
+## Featured Work
+
+### Mail the Wildcat Rewards Card pilot to Texas, where 43% of customers qualify
+
+**Client:** Bear Down Bank · **For:** VP of Card Growth · **Decision:** which customer group gets the Wildcat Rewards Card pilot mailing
+
+**Recommendation:** Send the pilot to Texas, where 68 customers qualify under Credit Risk's guardrails at the 670 FICO cutoff (43%), well ahead of the next-best state at 27%.
+
+**Built with:** Tableau (relationships, FIXED LOD calculations, parameters, navigation buttons), Excel (COUNTIFS validation)
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/noah.slepian/viz/BearDownBankRewards/ExploratoryDashboard)
+
+### Replace 407 non-contactless cards early for $3,256
+
+**Client:** Bear Down Bank · **For:** Director of Card Operations · **Decision:** which non-contactless cards go in this quarter's one early-replacement batch, and what it will cost
+
+**Recommendation:** Replace the 407 non-contactless cards that expire more than seven months from now, at $8 per card ($3,256). Cards expiring sooner will be reissued automatically, so replacing them early would waste budget.
+
+**Built with:** Tableau (relationships, date calculations, navigation buttons), Excel
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/noah.slepian/viz/BearDownBank_17926519744270/ExploratoryDashboard)
+
+### Rework the Inside Sales tier: its accounts lose $16,822 after cost to serve
+
+**Client:** Southwest Office Solutions · **For:** VP of Sales · **Decision:** which one change to make to the FY2026 account service policy: tiers, cost to serve, or discounting
+
+**Recommendation:** Redefine the Inside Sales tier or cut what it costs to serve. It is the only tier with negative net contribution (-$16,822), while Managed (+$24,740) and Self-Serve (+$15,397) both earn money.
+
+**Built with:** Tableau (Top N and context filters, filter actions), Excel (PivotTables, slicers, net contribution per account)
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/noah.slepian/viz/BNAN430AccountProfitability/AccountPortfolioDashboard)
+
+---
+
+## More Work
+
+- **Tables margin recovery (Southwest Office Solutions):** recommended putting Tables on a margin-recovery plan with smaller discounts; Tables lose $55 per item sold. [Tableau Public](https://public.tableau.com/app/profile/noah.slepian/viz/InitialE-CommerceProfitabilityAnalysisBNAN430/ExploratoryDash)
+- **Adobe Express work sample:** Wildcat Rewards pilot recommendation for Bear Down Bank's VP of Card Growth. [PDF](adobe/slepian-data-storytelling.pdf) · [Adobe Express](https://express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:30b370dc-e13c-591b-b3cc-aa934a012e79?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+- **Adobe Express product pitch:** six-week first phase to prepare the Texas pilot mailing. [PDF](adobe/slepian-product-pitch.pdf) · [Adobe Express](https://express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:b9fa5e37-c809-5f17-80c3-8cfc33e9785e?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+- **College Football Attendance Analysis:** [one-line description of the question it answers]. [Tableau Public](https://public.tableau.com/app/profile/noah.slepian/viz/CFBAttendanceAnalysis_17337830065620/Story1)
+
+---
+
+## Training and Credentials
+
+**Power BI (DataCamp)**: certificates in the [power-bi folder](power-bi/) · [Power BI story on Tableau Public](https://public.tableau.com/app/profile/noah.slepian/viz/PowerBIDataCampBNAN430/PowerBIStory)
+
+- Introduction to Power BI, September 30, 2026
+- Introduction to DAX, October 7, 2026
+- Data Visualization in Power BI, October 13, 2026
+
+**Adobe Express**: work samples and badges in the [adobe folder](adobe/)
+
+- Data Storytelling with Adobe Express, November 2, 2026
+- Product Pitch with Generative AI in Adobe Express, November 16, 2026
+
+**AI Fluency: Framework & Foundations**: certificate in the [ai folder](ai/)
+
+---
+
+## How I Use AI
+
+I use AI as a fast second opinion: critiquing dashboards against Storytelling with Data principles, planning slide structure, and stress-testing a recommendation against likely objections. I don't use it to produce or change numbers. Every figure, label and claim in my work comes from my own analysis, and I decide which suggestions to keep. More in my [ai folder](ai/).
+
+---
+
+## Course Log
+
+My original BNAN 430 entries, kept in the order I completed them.
+
 Portfolio projects from BNAN430. This will include visualizations from Tableau, Excel, PowerBI through DataCamp, and Adobe Express.
 
 Initial E-Commerce Profitability Analysis: Develop a set of profitability dashboards and explain your design choices. [a link to your published Tableau workbook](https://public.tableau.com/views/InitialE-CommerceProfitabilityAnalysisBNAN430/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link). If I were to do this again, I would create more visuals in the exploratory phase to spark creative ideas and get a better understanding of the data.
