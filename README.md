@@ -16,7 +16,7 @@ I believe data is only useful when people can act on it. I use Tableau, Excel an
 
 **Client:** Bear Down Bank · **For:** VP of Card Growth · **Decision:** which customer group gets the Wildcat Rewards Card pilot mailing
 
-**Recommendation:** Send the pilot to Texas, where 68 customers qualify under Credit Risk's guardrails at the 670 FICO cutoff (43%), well ahead of the next-best state at 27%.
+**Recommendation:** Send the pilot to Texas, where 68 customers qualify under Credit Risk's guardrails at the 670 FICO cutoff (43%), the highest qualifying rate among our largest markets.
 
 **Built with:** Tableau (relationships, FIXED LOD calculations, parameters, navigation buttons), Excel (COUNTIFS validation)
 
